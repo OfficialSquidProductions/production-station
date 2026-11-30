@@ -1,0 +1,45 @@
+:root {
+  color-scheme: dark;
+  --background: #191419;
+  --text: #f3eaf0;
+  --muted: #d8c7cf;
+  --pink: #ffa0b7;
+  --accent: #c5264b;
+  --border: #533742;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--background);
+  color: var(--text);
+}
+* { box-sizing: border-box; }
+body { max-width: 46rem; margin: 0 auto; padding: clamp(2rem, 8vh, 5.5rem) clamp(1.25rem, 5vw, 2.5rem) 2.5rem; font-size: 1.0625rem; line-height: 1.6; }
+h1 { color: var(--pink); font-size: clamp(2.375rem, 7vw, 3.5rem); line-height: 1.04; margin: 0 0 .9rem; letter-spacing: -.044em; }
+h2 { font-size: 1.4rem; line-height: 1.24; margin: 0 0 1rem; letter-spacing: -.016em; }
+p { margin: .65rem 0 1rem; }
+a { color: var(--pink); text-underline-offset: .19em; }
+a:hover { color: #ffd4df; }
+a:focus-visible { outline: 3px solid var(--pink); outline-offset: 4px; }
+.brand { display: flex; align-items: center; gap: .45rem; margin: 0 0 1.1rem -.25rem; }
+.brand p { margin: 0; font-size: .875rem; font-weight: 650; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.brand img { display: block; }
+.lede { margin: 0 0 .7rem; font-size: clamp(1.14rem, 3.2vw, 1.32rem); line-height: 1.35; font-weight: 650; }
+.downloads { display: flex; flex-wrap: wrap; align-items: center; gap: .7rem 1.15rem; margin: 1.55rem 0 .75rem; }
+.download { display: inline-flex; align-items: center; justify-content: center; gap: .65rem; padding: .72rem 1.05rem; border-radius: .45rem; background: var(--accent); color: #fff; font-weight: 700; text-decoration: none; }
+.download:hover { background: #a71738; color: #fff; }
+.notes { font-size: .95rem; padding: .6rem 0; }
+.small { color: var(--muted); font-size: .9rem; }
+section, footer { margin-top: 2.4rem; padding-top: 1.6rem; border-top: 1px solid var(--border); }
+dl { margin: 0; }
+dl > div { border-left: 2px solid var(--border); padding: .1rem 0 .85rem .9rem; }
+dl > div:last-child { padding-bottom: .1rem; }
+dt { font-size: .85rem; font-variant-numeric: tabular-nums; font-weight: 700; color: var(--pink); }
+dt span { margin-left: .5rem; font-size: 1.02rem; color: var(--text); }
+dd { margin: .25rem 0 0 1.7rem; color: var(--muted); font-size: .96rem; }
+footer img { display: block; max-width: 100%; height: auto; margin-bottom: .55rem; }
+footer nav { display: flex; flex-wrap: wrap; gap: .5rem 1.1rem; font-size: .92rem; }
+@media (max-width: 400px) {
+  .downloads { align-items: stretch; flex-direction: column; gap: .25rem; }
+  .notes { text-align: center; }
+}
+@media (forced-colors: active) {
+  .download { border: 1px solid ButtonText; }
+}
