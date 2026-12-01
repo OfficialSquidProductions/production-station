@@ -3,14 +3,14 @@
   <channel>
     <title>Production Station</title>
     <item>
-      <title>Production Station 0.2.5</title>
-      <pubDate>Mon, 30 Nov 2026 18:50:34 +0000</pubDate>
-      <description>Initial standalone macOS release. Script breakdown, stripboards, shot lists and daily call sheets. Uses the red SP icon and its own signed updater; Production Desk is unchanged.</description>
-      <sparkle:version>25</sparkle:version>
-      <sparkle:shortVersionString>0.2.5</sparkle:shortVersionString>
+      <title>Production Station 0.2.6</title>
+      <pubDate>Tue, 01 Dec 2026 17:38:51 +0000</pubDate>
+      <description>Drag shooting days and scenes directly on the calendar without a confirmation dialog. Cast Lose At uses estimated wrap or the recorded availability window, and supports manual overrides. Uses the red SP icon and its own signed updater.</description>
+      <sparkle:version>26</sparkle:version>
+      <sparkle:shortVersionString>0.2.6</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <enclosure url="https://github.com/OfficialSquidProductions/production-station/releases/download/v0.2.5/Production-Station-macOS-arm64.zip" length="147850363" type="application/octet-stream" sparkle:edSignature="LvHFdZvuIs94npQcDin/j+cxNkWdyYwUxc3p7T2qIRURoBDFdI1qpmx2zrQ/7DAnARnGfTBOFXRf1RXPqH66DQ==" />
+      <enclosure url="https://github.com/OfficialSquidProductions/production-station/releases/download/v0.2.6/Production-Station-macOS-arm64.zip" length="145435393" type="application/octet-stream" sparkle:edSignature="KIUtEyl7VwmThsacrl6+RbjIZpiru4kc+6HkIlZYY4PbWaj5D111N7oxQ0dMkjII7kbYu2SsXFbBJsJXIoc6BA==" />
     </item>
   </channel>
 </rss>
