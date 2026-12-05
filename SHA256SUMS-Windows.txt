@@ -1,1 +1,1 @@
-7b1f279bd4b31f39c3422e497f5c3c629064548ee9c93ff588fccc0f97d384f0  Production-Station-Windows-0.2.7-x64-Setup.exe
+3850fc409355c749b14a5eb37eac3b4a58bde16243dbdf94bd3980114b556499  Production-Station-Windows-0.2.8-x64-Setup.exe

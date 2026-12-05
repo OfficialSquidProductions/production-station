@@ -3,14 +3,14 @@
   <channel>
     <title>Production Station</title>
     <item>
-      <title>Production Station 0.2.7</title>
-      <pubDate>Sat, 05 Dec 2026 20:33:17 +0000</pubDate>
-      <description>Host or join an online Production Station session between Mac and Windows. The host chooses the active project’s shared workspaces and approves guests.</description>
-      <sparkle:version>27</sparkle:version>
-      <sparkle:shortVersionString>0.2.7</sparkle:shortVersionString>
+      <title>Production Station 0.2.8</title>
+      <pubDate>Sat, 05 Dec 2026 23:31:13 +0000</pubDate>
+      <description>Host or join an online Production Station session between Mac and Windows. Hosts approve Editors or Viewers for supported fields in the active project.</description>
+      <sparkle:version>28</sparkle:version>
+      <sparkle:shortVersionString>0.2.8</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <enclosure url="https://github.com/OfficialSquidProductions/production-station/releases/download/v0.2.7/Production-Station-macOS-arm64.zip" length="145491580" type="application/octet-stream" sparkle:edSignature="B5DZ6YkgcYrtVq0UL39mOa417aiVAP2FRr9y8deEcBac1A3wwcfo/xEsYPnJO03+DoCZ5OyQ46ts/919Ez7DCA==" />
+      <enclosure url="https://github.com/OfficialSquidProductions/production-station/releases/download/v0.2.8/Production-Station-macOS-arm64.zip" length="145500454" type="application/octet-stream" sparkle:edSignature="/ZIYRMuSrCGzEQXlFw0wMOgwOk2PfkH5QeCChF4BBCJmN9gDDq4n8B4ACiIi4G5n9kdkDgKBuS+ODF7CZglpBQ==" />
     </item>
   </channel>
 </rss>
