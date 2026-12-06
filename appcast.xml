@@ -1,25 +1,17 @@
 <?xml version='1.0' encoding='utf-8'?>
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
-    <title>Production Station</title>
+    <title>Production Station Updates</title>
     <item>
-      <title>Production Station 0.2.9</title>
-      <description>Editors can suggest within-day strip order, add or remove empty shooting days, and add, order and remove eligible shots. The shared Daily Sheet preview includes approved shoot estimates and draft paper and color settings.</description>
-      <sparkle:version>29</sparkle:version>
-      <sparkle:shortVersionString>0.2.9</sparkle:shortVersionString>
+      <title>Production Station 0.3.0</title>
+      <sparkle:version>30</sparkle:version>
+      <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <enclosure url="https://github.com/OfficialSquidProductions/production-station/releases/download/v0.2.9/Production-Station-macOS-arm64.zip" length="145538801" type="application/octet-stream" sparkle:edSignature="TjI61r2GDI2GbomsOu7opGwbNycTenc6fXoLEg6xGl+nemzMPKXfVPDEcTgmb3ChFZ3DwKgLW6otB8Uiz5+JCw==" />
-    </item>
-    <item>
-      <title>Production Station 0.2.8</title>
-      <pubDate>Sat, 05 Dec 2026 23:31:13 +0000</pubDate>
-      <description>Host or join an online Production Station session between Mac and Windows. Hosts approve Editors or Viewers for supported fields in the active project.</description>
-      <sparkle:version>28</sparkle:version>
-      <sparkle:shortVersionString>0.2.8</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <enclosure url="https://github.com/OfficialSquidProductions/production-station/releases/download/v0.2.8/Production-Station-macOS-arm64.zip" length="145500454" type="application/octet-stream" sparkle:edSignature="/ZIYRMuSrCGzEQXlFw0wMOgwOk2PfkH5QeCChF4BBCJmN9gDDq4n8B4ACiIi4G5n9kdkDgKBuS+ODF7CZglpBQ==" />
+      <description>Production Station 0.3.0 adds the Scenic workspace and map collaboration, temporary reference caching, and reviewed wall and opening edits.
+
+Use the Scenic File and View menus while working on maps. The scene gallery can export individual PNGs or a multipage PDF.</description>
+      <enclosure url="https://github.com/OfficialSquidProductions/production-station/releases/download/v0.3.0/Production-Station-macOS-arm64.zip" length="145581974" type="application/octet-stream" sparkle:edSignature="ruCnafa/9LDtIvN1AgPhIjntemFBfGh7VKKFEC1RrP6+lXwozRq0vVX0NQJlMWMpFxVHLZgy72WF5T2akCpBAQ==" />
+      <pubDate>Sun, 06 Dec 2026 09:51:52 +0000</pubDate>
     </item>
   </channel>
 </rss>
