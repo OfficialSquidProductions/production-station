@@ -1,9 +1,10 @@
 # Production Station
 
-Production Station is a standalone app for Apple silicon Macs and Windows 11 x64 from Squid Productions for script breakdown, scheduling, shot lists and daily call sheets. It is separate from Production Desk and keeps its own projects and update feed.
+Production Station by Squid Productions brings script breakdown, scheduling, shot lists and daily call sheets into one app. It keeps its own local workspace and runs alongside Production Desk.
 
-- [Mac download and release notes](https://github.com/OfficialSquidProductions/production-station/releases/latest)
-- Requires macOS 13 or later and an Apple silicon Mac.
-- Extract the ZIP and move Production Station.app to Applications. In the app, use Production Station → Check for Updates… to check for signed updates.
+[Download Production Station for Mac and Windows](https://squidproductions.org/production-station/). The download page includes the current installers, SHA-256 checksums and release notes for both platforms.
 
-- [Windows download and release notes](https://github.com/OfficialSquidProductions/production-station/releases/tag/windows-v0.2.6). Windows updates are checked automatically through the signed GitHub Windows channel. Windows may warn about or block the unsigned installer.
+- **Mac.** Requires Apple silicon and macOS 13 or later. Open the ZIP and move Production Station.app to Applications.
+- **Windows.** Requires Windows 11 x64. Open the downloaded installer. Windows may ask before running it.
+
+Production Station checks for updates after launch. Open **Settings → Software Updates** to check manually, review release notes and choose when to install.
