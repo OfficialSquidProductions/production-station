@@ -1,1 +1,1 @@
-115bbe4b8c9cd441351f36eae79fe3fc4b6f2ad9be40cef2a0e23a2389295f8d  Production-Station-Windows-0.3.0-x64-Setup.exe
+3f71c0af1d8b5131e97ae059c89f9b8f5905ffbcb487c8f9d8b05325a25e0990  Production-Station-Windows-0.3.1-x64-Setup.exe

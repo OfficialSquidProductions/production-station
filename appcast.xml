@@ -1,17 +1,20 @@
 <?xml version='1.0' encoding='utf-8'?>
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
-    <title>Production Station Updates</title>
+    <title>Production Station</title>
     <item>
-      <title>Production Station 0.3.0</title>
-      <sparkle:version>30</sparkle:version>
-      <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+      <title>Production Station 0.3.1</title>
+      <pubDate>Mon, 07 Dec 2026 15:00:22 +0000</pubDate>
+      <description>- Lined Script resumes coverage numbering when you reopen a production. Renumber to an unused full shot number while keeping the linked coverage.
+- Use Delete or Backspace on selected coverage or shots. Deletions still ask for confirmation and can be undone.
+- Find Time display, Temperature display, and Time zone in Production Info. Call sheet actions are now in Settings, above Quick Guide, with Light and Dark under Appearance.
+- Close Cast and Crew availability by clicking outside the chart. Open edits stay protected, and Choose on calendar lines up with the date controls.
+- Scenic keeps its save indicator in the top bar and removes the duplicate sidebar save line and dot.</description>
+      <sparkle:version>31</sparkle:version>
+      <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description>Production Station 0.3.0 adds the Scenic workspace and map collaboration, temporary reference caching, and reviewed wall and opening edits.
-
-Use the Scenic File and View menus while working on maps. The scene gallery can export individual PNGs or a multipage PDF.</description>
-      <enclosure url="https://github.com/OfficialSquidProductions/production-station/releases/download/v0.3.0/Production-Station-macOS-arm64.zip" length="145581974" type="application/octet-stream" sparkle:edSignature="ruCnafa/9LDtIvN1AgPhIjntemFBfGh7VKKFEC1RrP6+lXwozRq0vVX0NQJlMWMpFxVHLZgy72WF5T2akCpBAQ==" />
-      <pubDate>Sun, 06 Dec 2026 09:51:52 +0000</pubDate>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <enclosure url="https://github.com/OfficialSquidProductions/production-station/releases/download/v0.3.1/Production-Station-macOS-arm64.zip" length="145780439" type="application/octet-stream" sparkle:edSignature="oKPNqQac94Xs2irtSuJIY6T4LuaVeo6pMcFUXTGFWQCYipJZ8oUiewtee1noNE0VI7/yjOhZPbK3/O5y3uhQDQ==" />
     </item>
   </channel>
 </rss>
