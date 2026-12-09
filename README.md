@@ -7,4 +7,4 @@ Production Station by Squid Productions brings script breakdown, scheduling, sho
 - **Mac.** Requires Apple silicon and macOS 13 or later. Open the ZIP and move Production Station.app to Applications.
 - **Windows.** Requires Windows 11 x64. Open the downloaded installer. Windows may ask before running it.
 
-Production Station checks for updates after launch. Open **Settings → Software Updates** to check manually, review release notes and choose when to install.
+Production Station 0.3.5 and later check for updates when the app opens. Open **Settings → Software Updates** to check manually, review release notes and choose when to install.
