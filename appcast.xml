@@ -3,22 +3,18 @@
   <channel>
     <title>Production Station</title>
     <item>
-      <title>Production Station 0.3.5</title>
-      <pubDate>Wed, 09 Dec 2026 04:26:52 +0000</pubDate>
-      <description>Production Station 0.3.5
+      <title>Production Station 0.3.6</title>
+      <pubDate>Wed, 09 Dec 2026 05:58:49 +0000</pubDate>
+      <description>## Production Station 0.3.6
 
-- Checks for updates when the app opens and shows release notes before asking you to install. You can also check from Settings.
-- Editor invites enable shared project tools by default. Hosts continue to choose which sensitive items they share.
-- Cast and Crew cards in Production Info can be expanded, collapsed, and dragged to reorder. Daily Sheet editing lists use the roster order. The printed cast table uses ascending cast IDs.
-- Call sheets show Breakdown notes and tagged script excerpts as bullets under Special Instructions by Department. Deleted cast tags disappear from drafts. Issued sheets are preserved.
-- Main Breakdown saves the final Shoot location when you finish editing it.
-
-Hosts can opt in to share an exact shooting address with approved collaborators. Every Editor change to that address requires manual Host approval, even with Auto Approve enabled.</description>
-      <sparkle:version>35</sparkle:version>
-      <sparkle:shortVersionString>0.3.5</sparkle:shortVersionString>
+- Click a Lined Script note in Select mode to edit or select its text. Drag the note to move it.
+- Joined Editors can draw coverage in Continuous Scroll, create or link a shot on the line, and save the shot number, camera, framing, and notes.
+- Auto Approve applies routine Editor changes as they arrive, including linked-shot creation and edits. When it is off, changes go to Host review. Sensitive shared changes and coverage conflicts still require Host review.</description>
+      <sparkle:version>36</sparkle:version>
+      <sparkle:shortVersionString>0.3.6</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <enclosure url="https://github.com/OfficialSquidProductions/production-station/releases/download/v0.3.5/Production-Station-macOS-arm64.zip" length="145957320" type="application/octet-stream" sparkle:edSignature="tL+fowaXJsd3US17rypVyiBLUgY6nACiYW18rUCsz4eDCpiBdUzJk7tBvPrc+0vjL6lGWaD7MHG41HD6WMpODQ==" />
+      <enclosure url="https://github.com/OfficialSquidProductions/production-station/releases/download/v0.3.6/Production-Station-macOS-arm64.zip" length="145959750" type="application/octet-stream" sparkle:edSignature="InUAnM66fY94vRt5kFmBVgSn4usQZHtqXMXEMUg44OM4ktfeLdhsFAD62DaLZG1sDRjS7lMkIdmC1wT+l4MVBA==" />
     </item>
   </channel>
 </rss>
