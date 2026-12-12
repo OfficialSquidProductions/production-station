@@ -1,1 +1,1 @@
-1145030c5a8ebc1bfb3f3f7bdd3f6c9888dde5836802c9120b4ecd919c41d65d  Production-Station-macOS-arm64.zip
+f6631f79fa193022e639e9eb2eefec03779ff7bd448b86cc35c42b4813159244  Production-Station-macOS-arm64.zip

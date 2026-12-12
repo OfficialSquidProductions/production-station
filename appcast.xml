@@ -3,15 +3,14 @@
   <channel>
     <title>Production Station</title>
     <item>
-      <title>Production Station 0.3.10</title>
-      <pubDate>Fri, 11 Dec 2026 18:35:18 +0000</pubDate>
-      <description>- Daily Sheet now has an Export PNG button next to Export PDF. Choose a folder to save one numbered PNG per page, including the back page.
-- Export works for both draft and issued call sheets without issuing a new revision.</description>
-      <sparkle:version>40</sparkle:version>
-      <sparkle:shortVersionString>0.3.10</sparkle:shortVersionString>
+      <title>Production Station 0.3.11</title>
+      <pubDate>Sat, 12 Dec 2026 07:53:08 +0000</pubDate>
+      <description>Scenic cameras can only link to Shot List entries with linked coverage in Lined Script. Removing the last coverage link clears the camera’s shot link without changing the camera or deleting the shot.</description>
+      <sparkle:version>41</sparkle:version>
+      <sparkle:shortVersionString>0.3.11</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <enclosure url="https://github.com/OfficialSquidProductions/production-station/releases/download/v0.3.10/Production-Station-macOS-arm64.zip" length="145769509" type="application/octet-stream" sparkle:edSignature="tK+7/6s4hWqmJvjROnowG2DR7GWeayC34UjvSpfNnDmcmKEgEyzMzw9XO84aXtmSDga4ghVwk67+mgkYhG7SCQ==" />
+      <enclosure url="https://github.com/OfficialSquidProductions/production-station/releases/download/v0.3.11/Production-Station-macOS-arm64.zip" length="145769648" type="application/octet-stream" sparkle:edSignature="t2REPxPzKYLcg7xsqtnPUUxamZXAd9yAxobaZnetn33hVH9oL2puHE8hpcbklhhexFVKq1Hu9jFVs76D841LBg==" />
     </item>
   </channel>
 </rss>
